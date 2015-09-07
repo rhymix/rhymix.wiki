@@ -1,5 +1,5 @@
 
-> Draft 문서 입니다. 작성된 사항은 별경될 수 있음을 알려듭니다.
+> Draft 문서 입니다. 작성된 사항은 변경될 수 있음을 알려둡니다.
 
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/download.html)을 이용해서 XE를 문서화 하기 위한 주석 규칙을 설명합니다.
 
