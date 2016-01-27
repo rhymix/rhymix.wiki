@@ -1,0 +1,1 @@
+- [개발에 참여하고 싶으신 분들께 드리는 안내문](https://github.com/rhymix/rhymix/blob/master/CONTRIBUTING.md)
