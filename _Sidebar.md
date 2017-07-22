@@ -1,2 +1,2 @@
 - [개발 참여 안내문](https://github.com/rhymix/rhymix/blob/master/CONTRIBUTING.md)
-- [nginx rewrite 설정하기](https://github.com/rhymix/rhymix/blob/master/common/manual/server_config/rhymix-nginx-help.md)
+- [매뉴얼](https://github.com/rhymix/rhymix-docs)
